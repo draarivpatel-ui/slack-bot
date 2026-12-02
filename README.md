@@ -1,6 +1,6 @@
 # Aariv Bot - My Hack Club Slack Bot + Live Browser Sandbox
 
-**Try the Live Interactive Slack Sandbox in Your Browser:** [https://aariv.me/slack-bot/](https://aariv.me/slack-bot/)
+**Try the Live Interactive Slack Sandbox in Your Browser:** [https://aariv.xyz/slack-bot/](https://aariv.xyz/slack-bot/)
 
 ![Aariv Bot Interactive Slack Simulator](screenshot.png)
 
@@ -11,7 +11,7 @@ I built **Aariv Bot** for the Hack Club Stardance **"Make a Slack Bot"** mission
 
 When you build a Slack bot inside a huge shared workspace like the Hack Club Slack, two things become annoying right away:
 1. **Slash command collisions**: If fifty people register `/ping` or `/roll` in the same workspace, only the most recently installed bot receives the payload. That is why I namespaced all five of my slash commands under `/aariv-*` (`PREFIX = "/aariv-"` at the top of `index.js`).
-2. **Testing when your local laptop is asleep**: Since Socket Mode bots run as a local Node.js process over WebSockets (`xapp-` token), a reviewer looking at your GitHub repo when your terminal isn't running can't easily see the bot respond. To solve that, I also built an interactive `#stardance-bot-testing` web sandbox at [https://aariv.me/slack-bot/](https://aariv.me/slack-bot/) that runs the exact command handlers alongside a live Socket Mode WebSocket frame inspector!
+2. **Testing when your local laptop is asleep**: Since Socket Mode bots run as a local Node.js process over WebSockets (`xapp-` token), a reviewer looking at your GitHub repo when your terminal isn't running can't easily see the bot respond. To solve that, I also built an interactive `#stardance-bot-testing` web sandbox at [https://aariv.xyz/slack-bot/](https://aariv.xyz/slack-bot/) that runs the exact command handlers alongside a live Socket Mode WebSocket frame inspector!
 
 
 ## All 5 Slash Commands & Event Handlers
@@ -49,7 +49,7 @@ When you build a Slack bot inside a huge shared workspace like the Hack Club Sla
 | File | Purpose |
 | --- | --- |
 | `index.js` | Complete Node.js + `@slack/bolt` Socket Mode bot implementing all 5 `/aariv-*` slash commands and `app_mention` threaded replies. |
-| `index.html` | Interactive `#stardance-bot-testing` Slack workspace simulator and Socket Mode payload inspector at [https://aariv.me/slack-bot/](https://aariv.me/slack-bot/). |
+| `index.html` | Interactive `#stardance-bot-testing` Slack workspace simulator and Socket Mode payload inspector at [https://aariv.xyz/slack-bot/](https://aariv.xyz/slack-bot/). |
 | `package.json` | Node dependencies (`@slack/bolt`, `dotenv`, `axios`) and `npm start` script. |
 | `.env.example` | Template for `SLACK_BOT_TOKEN`, `SLACK_SIGNING_SECRET`, and `SLACK_APP_TOKEN`. |
 | `screenshot.png` | Screenshot of Aariv Bot running inside the interactive simulator. |
@@ -58,7 +58,7 @@ When you build a Slack bot inside a huge shared workspace like the Hack Club Sla
 ## How to Run the Bot Locally
 
 ### Option 1: Try the Browser Sandbox Instantly
-Open **[https://aariv.me/slack-bot/](https://aariv.me/slack-bot/)** to run `/aariv-ping`, `/aariv-hello`, `/aariv-roll 2d20`, `/aariv-fact`, `/aariv-help`, and `@Aariv Bot` mentions right in your browser.
+Open **[https://aariv.xyz/slack-bot/](https://aariv.xyz/slack-bot/)** to run `/aariv-ping`, `/aariv-hello`, `/aariv-roll 2d20`, `/aariv-fact`, `/aariv-help`, and `@Aariv Bot` mentions right in your browser.
 
 ### Option 2: Run the Live Socket Mode Bot in Slack
 1. Clone this repo and install dependencies:
